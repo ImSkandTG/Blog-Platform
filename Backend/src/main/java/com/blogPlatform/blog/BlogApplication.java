@@ -1,13 +1,13 @@
-package com.blogPlatform.Blog.Platform;
+package com.blogPlatform.blog;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class BlogPlatformApplication {
+public class BlogApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(BlogPlatformApplication.class, args);
+		SpringApplication.run(BlogApplication.class, args);
 	}
 
 }
